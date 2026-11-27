@@ -16,12 +16,6 @@ Hi there! I'm Osman, a Computer Engineering graduate from Ankara University and 
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OSMANSAKIR&layout=compact&theme=radical&langs_count=6" alt="Most Used Languages" height="165">
-</div>
-
----
-
 <div align="center"><i>engineer by training, designer by habit</i></div>
 
 <!-- Wave emoji: Twemoji (https://github.com/jdecked/twemoji), CC-BY 4.0 -->
